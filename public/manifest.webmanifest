@@ -1,0 +1,16 @@
+{
+  "name": "Teyvat Offline Map",
+  "short_name": "Teyvat Map",
+  "description": "Peta interaktif offline bergaya HoYoLAB dengan peti, oculus, puzzle, dan pelacak progres.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d111a",
+  "theme_color": "#0d111a",
+  "icons": [
+    {
+      "src": "./assets/features/waypoint-shrine.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
